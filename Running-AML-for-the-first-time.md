@@ -2,7 +2,7 @@ First off, AML is a **coremod**. I know what you might be asking:
 
 > What is a coremod?
 
-Well, a coremod is a mod that can alter aspects of Minecraft. It can use AccessTransformers or ASM to alter aspects of the game.
+Well, a coremod is a mod that can alter aspects of Minecraft or load things in before the game starts. It can use AccessTransformers or ASM to alter aspects of the game.
 
 **(*AML does not alter any aspects of the game.*)**
 
